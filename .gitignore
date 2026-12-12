@@ -1,0 +1,12 @@
+# Local editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+# LaTeX intermediate files (keep final PDFs)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
